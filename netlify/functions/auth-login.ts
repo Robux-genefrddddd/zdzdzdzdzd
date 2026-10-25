@@ -1,5 +1,5 @@
 import { Handler } from "@netlify/functions";
-import crypto from "crypto";
+import * as crypto from "crypto";
 
 function hashPassword(password: string): string {
   return crypto.createHash("sha256").update(password).digest("hex");

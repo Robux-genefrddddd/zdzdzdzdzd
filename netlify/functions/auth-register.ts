@@ -1,5 +1,5 @@
 import { Handler } from "@netlify/functions";
-import crypto from "crypto";
+import * as crypto from "crypto";
 
 const DATA_DIR = "/tmp/data";
 
